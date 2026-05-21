@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:firebase_core/firebase_core.dart';
 import 'firebase_options.dart';
-import 'pages/login_screen.dart';
+import 'pages/main_nav_screen.dart';
 import 'utils/app_colors.dart';
 
 void main() async {
@@ -30,7 +30,7 @@ class BorneoScholarApp extends StatelessWidget {
             ),
             useMaterial3: true,
           ),
-          home: const LoginScreen(),
+          home: const MainNavScreen(),
          );
   }
 }
